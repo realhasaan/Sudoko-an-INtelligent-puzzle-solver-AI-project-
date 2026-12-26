@@ -34,3 +34,5 @@ python main.py
 - A node is one tried assignment; a backtrack is one undone assignment.
 - The solver's existing time limit is 30 seconds per puzzle run.
 - To edit a puzzle, select a cell and type a digit 1–9; use Delete/Backspace to clear it.
+# Sudoko-an-INtelligent-puzzle-solver-AI-project-
+Presenting you my Artififcial INtelligence project which is basically a puzzle solver it uses multiple algorith to solve the sudoko puzzle game including (CSP,backtracking ,forward checking,mrv+lc and combined algorithm).
